@@ -1,0 +1,12 @@
+body {
+
+    background-color: rgb(126, 158, 126);
+}
+
+#mi-nombre {
+ 
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
